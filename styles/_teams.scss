@@ -1,0 +1,42 @@
+.teams-wrapper {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+
+    @media(max-width: 64rem) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media(max-width: 32rem) {
+        grid-template-columns: 1fr;
+    }
+
+    .team-item {
+        background: #323232;
+
+        .team-title {
+            background: #202020;
+            color: #fff;
+            text-align: center;
+            margin: 0;
+            padding: 0.5rem 0;
+        }
+
+        .team-members {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+
+            color: #fff;
+            text-align: center;
+
+            li {
+                margin-top: 0.75rem;
+
+                &:last-of-type {
+                    margin-bottom: 0.75rem;
+                }
+            }
+        }
+    }
+}

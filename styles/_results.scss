@@ -1,0 +1,31 @@
+.results {
+    margin: 10rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @media(max-width: 48rem) {
+        margin: 8rem auto;
+    }
+
+    h1 {
+        text-align: center;
+
+        @media(max-width: 48rem) {
+            font-size: 175%;
+        }
+    }
+
+    a {
+        color: #ccccff;
+        font-size: 125%;
+
+        &:hover, &:focus {
+            text-decoration: underline;
+        }
+
+        @media(max-width: 48rem) {
+            font-size: 110%;
+        }
+    }
+}

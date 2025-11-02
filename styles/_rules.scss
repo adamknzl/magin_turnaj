@@ -1,0 +1,41 @@
+.rules {
+    h3 {
+        text-indent: 1rem;
+    }
+
+    h4 {
+        text-indent: 2rem;
+        margin: 0.5rem 0;
+    }
+
+    p {
+        margin-left: 3rem;
+    }
+
+    ul {
+        margin-top: 0;
+        margin-left: 3.5rem;
+    }
+
+    a {
+        color: var(--main-text-color-light);
+        text-decoration: underline;
+
+        &:hover, &:focus {
+            text-decoration: none;
+        }
+    }
+
+    .rules-end {
+        text-align: center;
+
+        a {
+            color: var(--main-text-color-light);
+            font-weight: bold;
+
+            &:hover, &:focus {
+                text-decoration: underline;
+            }
+        }
+    }
+}

@@ -1,0 +1,143 @@
+$primary: #9F00FF;
+
+.btn-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 1.1875rem;
+    padding-left: 0;
+    padding-right: 0;
+    border: none;
+    background-color: transparent;
+    color: inherit;
+    cursor: pointer;
+    transition: .3s ease;
+
+    &:focus {
+        outline: none;
+    }
+
+    &__bars {
+        display: block;
+        position: relative;
+        width: 2.25rem;
+        height: 0.15rem;
+        background-color: $primary;
+        transition: .3s;
+
+        &:before, &:after {
+            content: "";
+            display: block;
+            position: absolute;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: $primary;
+            transition: .3s;
+        }
+
+        &:before {
+            transform: translate(0, -10px);
+        }
+
+        &:after {
+            transform: translate(0, 10px);
+        }
+    }
+
+    .menu-open & {
+
+        .btn-menu__bars {
+            background-color: transparent;
+
+            &:before {
+                transform: rotate(45deg);
+            }
+
+            &:after {
+                transform: rotate(-45deg);
+            }
+        }
+    }
+}
+
+.header-menu-mobile {
+    z-index: 1000 !important;
+    transform: translateX(-100%);
+    transition: transform 0.2s ease-out;
+
+    &.active {
+        transform: translateX(0);
+    }
+
+    height: 100vh;
+    width: 40vw;
+    background: linear-gradient(-135deg, #9F00FF 0%, hsl(277, 100%, 25%) 100%);
+    
+    z-index: 100;
+    
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    ul {
+        margin: 20vh 0 0 2rem;
+        padding: 0;
+
+        li {
+            list-style: none;
+            margin-top: 1.5rem;
+        }
+
+        a {
+            color: #fff;
+            font-weight: 600;
+            font-size: 140%;
+
+            &.header-menu-registration {
+                background-color: #fff;
+                color: var(--main-heading-color) !important;
+            }
+        }
+    }
+}
+
+@media(min-width: 48.0625rem) {
+    .btn-menu, .header-menu-mobile {
+        display: none;
+    }
+}
+
+@media(max-width: 45rem) {
+    .header-menu-mobile {
+        ul {
+            margin: 20vh 0 0 1.75rem;
+        }
+    }
+}
+
+@media(max-width: 40rem) {
+    .header-menu-mobile {
+        width: 45vw;
+    }
+}
+
+@media(max-width: 33rem) {
+    .header-menu-mobile {
+        ul a {
+            font-size: 120%;
+        }
+    }
+}
+
+@media(max-width: 30rem) {
+    .header-menu-mobile {
+        width: 12rem;
+    }
+}
+
+@media(max-width: 21rem) {
+    .header-menu-mobile {
+        width: 10rem;
+    }
+}

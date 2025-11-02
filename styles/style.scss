@@ -1,0 +1,96 @@
+@import 'content-wrapper';
+@import 'header';
+@import 'footer';
+@import 'mobile-menu';
+@import 'scrollbar';
+@import 'hero';
+@import 'teams';
+@import 'leaderboard';
+@import 'rules';
+@import 'contact';
+@import 'about';
+@import 'results';
+@import 'home';
+
+/* VARIABLES */
+:root {
+    --main-background-color: #000037;
+    --main-text-color: #323232;
+    --main-heading-color: #9F00FF;
+    --main-text-color-light: #ccccff;
+}
+
+/* GENERAL */
+html {
+	box-sizing: border-box;
+}
+
+*, *:before, *:after {
+	box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    color: var(--main-text-color);
+    background-color: var(--main-background-color);
+    font-size: 100%;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.container:before,
+.group:before,
+.menu:before,
+.container:after,
+.group:after,
+.menu:after {
+	content: " ";
+	display: table;
+}
+
+.container:after,
+.group:after,
+.menu:after {
+	clear: both;
+}
+
+.container,
+.group,
+.menu {
+	*zoom: 1;
+}
+
+a {
+	text-decoration: none;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+/* MAIN */
+.signup-form {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    margin-bottom: 20rem;
+}
+
+.table-dates {
+    td {
+        padding-right: 2rem;
+    }
+}
+
+@media(max-width: 33rem) {
+    .table-dates {
+        border-collapse: collapse;
+
+        td {
+            padding-right: 1rem;
+            border-bottom: 2px solid hsl(240, 100%, 90%);
+        }
+    }
+}
